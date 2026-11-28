@@ -68,7 +68,7 @@
   function renderProjects() {
     var host = $('projects');
     host.querySelectorAll('.proj').forEach(function (n) { n.remove(); });
-    var html = C.projects.slice(0, 2).map(function (p, i) {
+    var html = C.projects.map(function (p, i) {
       var num = pad(i + 1);
       var domain = p.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
       var rev = i % 2 === 1;
@@ -85,7 +85,7 @@
             '</a>' +
           '</div>' +
           '<div style="flex: 1 1 32%; min-width: 260px; display: flex; flex-direction: column; gap: 20px; padding-top: 24px">' +
-            '<span class="mono" style="font-size: 11px; color: var(--acc)">' + esc(t('projectLabel')) + ' ' + num + ' / 02</span>' +
+            '<span class="mono" style="font-size: 11px; color: var(--acc)">' + esc(t('projectLabel')) + ' ' + num + ' / ' + pad(C.projects.length) + '</span>' +
             '<h3 class="disp" style="margin: 0; font-weight: 500; font-size: clamp(26px, 2.8vw, 40px); line-height: 1.12; letter-spacing: -0.02em">' + esc(p.name) + '</h3>' +
             '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" class="btn btn-p disp" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: var(--acc); color: #060807; text-decoration: none; font-weight: 600">' + esc(t('viewProject')) + ' ' + ARROW + '</a>' +
           '</div>' +

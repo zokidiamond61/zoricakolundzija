@@ -50,7 +50,8 @@ window.KZ_CONTENT = {
 
   projects: [
     { name: 'Fond za profesionalnu rehabilitaciju i zapošljavanje invalida', url: 'https://www.fondinvrs.org/',  image: 'images/web/fondinvrs.jpg' },
-    { name: 'Puzzi Rent',                                                    url: 'https://www.puzzirent.com/', image: 'images/web/puzzirent.jpg' }
+    { name: 'Puzzi Rent',                                                    url: 'https://www.puzzirent.com/', image: 'images/web/puzzirent.jpg' },
+    { name: 'Nan Numero',                                                    url: 'https://nannumero.github.io/nannumero1/', image: 'images/web/nannumero.jpg' }
   ],
 
   skills: [
