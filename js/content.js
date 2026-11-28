@@ -54,6 +54,14 @@ window.KZ_CONTENT = {
     { name: 'Nan Numero',                                                    url: 'https://nannumero.github.io/nannumero1/', image: 'images/web/nannumero.jpg' }
   ],
 
+  /* MOBILNE APLIKACIJE — playStore: '' znači „Uskoro“ (kad Google odobri, upiši link) */
+  apps: [
+    { name: 'Numenara', icon: 'images/apps/numenara-icon.png',
+      shots: ['images/apps/numenara-1.jpg', 'images/apps/numenara-2.jpg', 'images/apps/numenara-3.jpg'],
+      appStore: 'https://apps.apple.com/app/id6837479623',
+      playStore: '' }
+  ],
+
   skills: [
     { name: { sr: 'Programi i alati', en: 'Software & tools', de: 'Software & Tools' },
       items: ['Adobe Photoshop', 'Adobe Premiere Pro', 'Canva', 'WordPress', 'Elementor', 'AI Tools (Claude, ChatGPT)'] },
