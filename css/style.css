@@ -130,4 +130,7 @@ a{color:var(--acc)}a:hover{color:#ECF1EC}
   .langsw .pill{min-width:30px !important;min-height:26px !important;font-size:10px !important}
   .proj{flex-direction:column !important}
   .proj-num{font-size:96px !important}
+  .kicker{line-height:1.7}
+  .k-dash{display:none}
+  .k-b{display:block}
 }

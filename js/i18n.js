@@ -3,7 +3,8 @@ window.KZ_I18N = {
   en: {
     role: 'Visual & web portfolio',
     navAbout: 'About', navWorks: 'Works', navWeb: 'Web', navSkills: 'Skills', navContact: 'Contact',
-    kicker: 'Creative portfolio — drawings · illustration · web',
+    kickerA: 'Creative portfolio',
+    kickerB: 'drawings · illustration · web',
     heroA: 'This is my creative space.',
     heroIntro: 'A place where my drawings, visual ideas and web projects meet.',
     ctaWork: 'See my work', ctaContact: 'Get in touch',
@@ -32,7 +33,8 @@ window.KZ_I18N = {
   sr: {
     role: 'Vizuelni i web portfolio',
     navAbout: 'O meni', navWorks: 'Radovi', navWeb: 'Web', navSkills: 'Vještine', navContact: 'Kontakt',
-    kicker: 'Kreativni portfolio — crtež · ilustracija · web',
+    kickerA: 'Kreativni portfolio',
+    kickerB: 'crtež · ilustracija · web',
     heroA: 'Ovo je moj kreativni prostor.',
     heroIntro: 'Mjesto gdje se susreću moji crteži, vizuelne ideje i web projekti.',
     ctaWork: 'Pogledaj radove', ctaContact: 'Kontaktiraj me',
@@ -61,7 +63,8 @@ window.KZ_I18N = {
   de: {
     role: 'Visuelles & Web-Portfolio',
     navAbout: 'Über mich', navWorks: 'Arbeiten', navWeb: 'Web', navSkills: 'Skills', navContact: 'Kontakt',
-    kicker: 'Kreatives Portfolio — Zeichnung · Illustration · Web',
+    kickerA: 'Kreatives Portfolio',
+    kickerB: 'Zeichnung · Illustration · Web',
     heroA: 'Das ist mein kreativer Raum.',
     heroIntro: 'Ein Ort, an dem sich meine Zeichnungen, visuellen Ideen und Webprojekte begegnen.',
     ctaWork: 'Meine Arbeiten', ctaContact: 'Kontakt aufnehmen',
