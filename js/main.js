@@ -111,7 +111,7 @@
         return '<img src="' + esc(src) + '" alt="' + esc(a.name) + ' — screen ' + (k + 1) + '" loading="lazy" class="app-shot" style="display: block; width: 31%; aspect-ratio: 1290 / 2796; object-fit: cover; border-radius: 18px; border: 1px solid rgba(236, 241, 236, 0.2); box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.8)' + (mid ? '; transform: translateY(-24px); box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.8), 10px 10px 0 0 rgba(200, 255, 46, 0.9)' : '') + '">';
       }).join('');
       return '' +
-        '<article class="proj app rv" style="display: flex; gap: 48px clamp(40px, 6vw, 96px); align-items: center">' +
+        '<article class="proj app rv" style="display: flex; flex-direction: row-reverse; gap: 48px clamp(40px, 6vw, 96px); align-items: center">' +
           '<div class="app-shots" style="flex: 1 1 58%; min-width: 0; display: flex; justify-content: center; align-items: flex-start; gap: 3.5%; padding-top: 24px">' + shots + '</div>' +
           '<div style="flex: 1 1 32%; min-width: 260px; display: flex; flex-direction: column; gap: 20px">' +
             '<span class="mono" style="font-size: 11px; color: var(--acc)">' + esc(t('appLabel')) + ' ' + pad(i + 1) + ' / ' + pad(C.apps.length) + '</span>' +
