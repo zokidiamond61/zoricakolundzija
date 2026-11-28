@@ -91,7 +91,7 @@
           '</div>' +
         '</article>';
     }).join('');
-    host.insertAdjacentHTML('beforeend', html + renderApps());
+    host.insertAdjacentHTML('beforeend', renderApps() + html);
   }
 
   /* ---------- Mobilne aplikacije ---------- */
