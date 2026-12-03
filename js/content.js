@@ -59,7 +59,7 @@ window.KZ_CONTENT = {
     { name: 'Numenara', icon: 'images/apps/numenara-icon.png',
       shots: ['images/apps/numenara-1.jpg', 'images/apps/numenara-2.jpg', 'images/apps/numenara-3.jpg'],
       appStore: 'https://apps.apple.com/app/id6837479623',
-      playStore: '' }
+      playStore: 'https://play.google.com/store/apps/details?id=com.nannumero.numenara' }
   ],
 
   skills: [
