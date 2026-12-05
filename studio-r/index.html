@@ -66,14 +66,14 @@ p{margin:0 0 12px;max-width:60ch}a{color:inherit}
 .ring::before{content:"";position:absolute;inset:-3px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,240,200,.95) 80%,transparent 90%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px));animation:spin 4s linear infinite}
 .hc{position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;justify-content:center;max-width:1240px;margin:0 auto;padding:110px max(5vw,16px) 120px}
 .eb{font:600 12px Montserrat,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--g2);margin-bottom:18px}
-.tt{position:relative;min-height:2.2em;font:700 clamp(40px,6.4vw,88px)/1.02 Montserrat,sans-serif;letter-spacing:-.02em;text-transform:uppercase}
-.tt h1{position:absolute;inset:0 auto auto 0;font:inherit;max-width:13ch;color:#f3e4c4}
+.tt{position:relative;display:grid;font:700 clamp(40px,6.4vw,88px)/1.02 Montserrat,sans-serif;letter-spacing:-.02em;text-transform:uppercase}
+.tt h1{grid-area:1/1;align-self:start;font:inherit;max-width:13ch;color:#f3e4c4}
 .tt h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
 .tt h1 .w i{display:inline-block;font-style:normal;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
 .tt h1.on .w i{transform:none}
 .tt h1.out .w i{transform:translateY(-110%);transition-duration:.6s}
-.sub{position:relative;min-height:3.4em;margin-top:22px;max-width:44ch;color:#ddd1bf;font-size:17px}
-.sub p{position:absolute;inset:0;margin:0;opacity:0;transform:translateY(12px);transition:opacity .8s .3s,transform .8s .3s}.sub p.on{opacity:1;transform:none}
+.sub{position:relative;display:grid;margin-top:22px;max-width:44ch;color:#ddd1bf;font-size:17px}
+.sub p{grid-area:1/1;margin:0;opacity:0;transform:translateY(12px);transition:opacity .8s .3s,transform .8s .3s}.sub p.on{opacity:1;transform:none}
 .hc .cta{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:30px;animation:up 1s .9s both}
 .lk{color:#f3e4c4;text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lk:hover{color:var(--g2)}
 .dots{position:absolute;z-index:3;left:50%;bottom:34px;transform:translateX(-50%);display:flex;gap:10px}
@@ -89,7 +89,7 @@ p{margin:0 0 12px;max-width:60ch}a{color:inherit}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes drop{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 @media(max-width:900px){.hs{display:none}.ring{right:-8%;top:16%;width:58vw}}
-@media(max-width:600px){.hero{min-height:640px}.hero::after{background:linear-gradient(0deg,rgba(10,8,6,.96) 30%,rgba(10,8,6,.55) 60%,rgba(10,8,6,.2))}.hc{justify-content:flex-end;padding-bottom:96px}.tt{min-height:3.2em}.sub{min-height:5em}.ring{display:none}.eb{letter-spacing:.2em}.scr b{display:none}}
+@media(max-width:600px){.hero{min-height:640px}.hero::after{background:linear-gradient(0deg,rgba(10,8,6,.96) 30%,rgba(10,8,6,.55) 60%,rgba(10,8,6,.2))}.hc{justify-content:flex-end;padding-bottom:96px}.ring{display:none}.eb{letter-spacing:.2em}.scr b{display:none}}
 </style>
 <header class="hero" id="top">
   <div class="sl on" style="--o:62% 45%"><img src="hero.jpg" alt="Enterijer salona Studio R sa krem stolicom i zlatnim svjetlom" fetchpriority="high"></div>
